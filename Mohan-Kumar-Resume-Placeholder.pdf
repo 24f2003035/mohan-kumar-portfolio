@@ -1,0 +1,57 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 1525 >>
+stream
+BT /F1 22 Tf 56 780 Td (MOHAN KUMAR) Tj ET
+BT /F2 11 Tf 56 752 Td (Data Science Student | Aspiring Data Scientist) Tj ET
+BT /F2 10 Tf 56 735 Td (Saran, Bihar, India | Open to internships) Tj ET
+BT /F1 11 Tf 56 709 Td (EDUCATION) Tj ET
+BT /F2 10.5 Tf 56 692 Td (IIT Madras Online BS in Data Science - 2nd Year \(in progress\)) Tj ET
+BT /F2 10 Tf 56 675.5 Td (CGPA: [Add when available] | Expected graduation: [Add year]) Tj ET
+BT /F1 11 Tf 56 649.5 Td (CURRENT FOCUS) Tj ET
+BT /F2 10.5 Tf 56 632.5 Td (Python, Statistics, Machine Learning, Web Development, Data Analytics) Tj ET
+BT /F1 11 Tf 56 606 Td (PROJECTS) Tj ET
+BT /F2 10.5 Tf 56 589 Td ([Project title] - [One-line summary and outcome]) Tj ET
+BT /F2 10.5 Tf 56 572.5 Td ([Project title] - [One-line summary and outcome]) Tj ET
+BT /F1 11 Tf 56 546 Td (EXPERIENCE) Tj ET
+BT /F2 10.5 Tf 56 529 Td ([Role title] - [Organization, period]) Tj ET
+BT /F1 11 Tf 56 502.5 Td (CERTIFICATIONS) Tj ET
+BT /F2 10.5 Tf 56 485.5 Td ([Certification name] - [Issuer, year]) Tj ET
+BT /F1 11 Tf 56 459 Td (ACHIEVEMENTS) Tj ET
+BT /F2 10.5 Tf 56 442 Td ([Achievement] - [Year]) Tj ET
+BT /F1 11 Tf 56 415.5 Td (LINKS) Tj ET
+BT /F2 10 Tf 56 398.5 Td (Email: your.email@example.com \(placeholder\)) Tj ET
+BT /F2 10 Tf 56 382.5 Td (LinkedIn: linkedin.com/in/your-profile \(placeholder\)) Tj ET
+BT /F2 10 Tf 56 366.5 Td (GitHub: github.com/your-username \(placeholder\)) Tj ET
+BT /F2 9 Tf 56 340.5 Td (This is a placeholder resume. Replace this PDF with your real resume before sharing it.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000001828 00000 n 
+0000001903 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1973
+%%EOF
